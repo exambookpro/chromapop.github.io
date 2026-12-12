@@ -1,20 +1,55 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Privacy Policy</title><link rel="stylesheet" href="style.css"></head><body><div class="wrap">
-<h1>Privacy Policy</h1><p class="muted">Last updated: <span id="date"></span></p>
-<p>This privacy policy applies to the Android apps (<b class="apps">our apps</b>) made by <b class="dev">the developer</b> ("we"). Our apps are free games.</p>
-<h2>Information we collect</h2>
-<p>We do not ask for your name, email, phone number or any account. Your game progress (levels, coins, settings) is saved only on your device.</p>
-<h2>Advertising (Google AdMob)</h2>
-<p>Our apps show ads from Google AdMob. Google may collect and use information such as your device's advertising ID, IP address, approximate location, device information and how you interact with ads, to show ads, measure them and prevent fraud. Learn more: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. You can reset or delete your advertising ID or opt out of personalised ads in your Android settings (Settings &gt; Google &gt; Ads / Privacy &gt; Ads). Users in the EEA, UK and Switzerland are asked for consent before personalised ads are shown.</p>
-<h2>Third-party services</h2><ul><li><a href="https://policies.google.com/privacy">Google Play Services</a></li><li><a href="https://support.google.com/admob/answer/6128543">Google AdMob</a></li></ul>
-<h2>Children</h2><p>Our apps are not directed at children under 13, and we do not knowingly collect personal information from children.</p>
-<h2>Data deletion</h2><p>All game data is stored on your device. Uninstalling the app deletes it. For any question, email us and we will reply.</p>
-<h2>Changes</h2><p>We may update this policy. Changes are posted on this page.</p>
-<h2>Contact</h2><p>Email: <a class="mail" href="#">email</a></p>
-<p><a href="index.html">Back</a></p></div>
-<script>
-document.getElementById('date').textContent=new Date(document.lastModified).toISOString().slice(0,10);
-fetch('site.json').then(r=>r.json()).then(s=>{document.querySelectorAll('.dev').forEach(e=>e.textContent=s.developerName);
-document.querySelectorAll('.apps').forEach(e=>e.textContent=s.apps.map(a=>a.name).join(', '));
-document.querySelectorAll('.mail').forEach(e=>{e.textContent=s.email;e.href='mailto:'+s.email})});
-</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <title>ChromaPop Privacy Policy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1>ChromaPop Privacy Policy</h1>
+    <p class="muted">Last updated: 12 December 2026</p>
+
+    <p>This Privacy Policy applies to the <strong>ChromaPop</strong> Android game (the “App”), published by <strong>Gaurav</strong> (“we”, “us” or “our”). It explains what information is handled when you use the App.</p>
+
+    <h2>1. Information handled by the App</h2>
+    <p>ChromaPop does not require you to create an account and does not ask you to provide your name, email address or phone number to play. Game progress and settings are stored locally on your device. We do not operate a game account or game-progress server for this App.</p>
+
+    <h2>2. Advertising and Google AdMob</h2>
+    <p>The App uses Google AdMob to display advertising. AdMob and its associated services may collect or receive information from the app or device, such as the advertising ID, IP address, device and app information, approximate location derived from IP address, ad impressions, and interactions with ads. Google may use this information to provide, measure and improve advertising, limit fraud and abuse, and for other purposes described in Google's policies and disclosures. The information may be processed by Google and its advertising partners under their own privacy terms.</p>
+    <p>For details about Google's data practices, see <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. You can review advertising privacy controls in your Android device settings; the exact menu may vary by device and Android version.</p>
+
+    <h2>3. Third-party services</h2>
+    <p>The App uses Google Mobile Ads (AdMob) and Google Play services. These services may process information as described in Google's policies:</p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+      <li><a href="https://support.google.com/admob/answer/6128543">Google AdMob and publisher policies</a></li>
+    </ul>
+
+    <h2>4. How we use and share information</h2>
+    <p>We use locally stored game progress to provide the game experience. We do not sell your personal information. Advertising-related information may be collected and shared by Google through the AdMob SDK to deliver and measure ads, prevent fraud, and operate its advertising services, as described in Google's policies. We do not receive the advertising information collected directly by Google unless Google makes it available through its publisher services or reports.</p>
+
+    <h2>5. Data storage, retention and deletion</h2>
+    <p>Game progress and settings are stored on your device and remain there until you clear the App's storage or uninstall the App. We do not maintain a separate server-side game profile for you. Information collected by Google AdMob is retained and deleted according to Google's policies and settings; please refer to Google's privacy resources for details and available controls. If you contact us by email, we use the information in your message only to respond and handle the enquiry, and retain it only as reasonably necessary for that purpose or to meet legal obligations.</p>
+
+    <h2>6. Data security</h2>
+    <p>We do not operate a backend account database for ChromaPop. Google is responsible for the security measures applicable to information processed through its services; please review Google's privacy and security information for details. When contacting us, avoid sending sensitive personal information by email.</p>
+
+    <h2>7. Children</h2>
+    <p>ChromaPop is not designed for children under 13, and we do not knowingly ask children under 13 to provide personal information. If you believe a child has provided personal information to us directly, contact us using the email below so we can review the request.</p>
+
+    <h2>8. Your choices and controls</h2>
+    <p>You can stop the App's local storage by clearing its data or uninstalling it. You can also review the advertising and privacy controls provided by Google and your Android device. Google's controls and their availability may vary by country, device and account.</p>
+
+    <h2>9. Changes to this policy</h2>
+    <p>We may update this Privacy Policy when the App or applicable requirements change. The updated policy will be posted on this page with a revised “Last updated” date.</p>
+
+    <h2>10. Contact</h2>
+    <p>Developer: Gaurav<br>
+    App: ChromaPop<br>
+    Privacy contact: <a href="mailto:eng.acrgp@gmail.com">eng.acrgp@gmail.com</a></p>
+  </main>
+</body>
+</html>
